@@ -8,7 +8,6 @@ __pycache__/
 *.pyc
 
 # Data lourde
-*.csv
 *.h5
 *.pt
 *.pth

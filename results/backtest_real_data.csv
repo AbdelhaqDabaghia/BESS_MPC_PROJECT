@@ -1,0 +1,5 @@
+Strategy,Total Revenue (EUR),Avg/Day (EUR),Final SoC
+Day-Ahead,68.03,9.72,86.3%
+MPC_RollingHorizon,68.03,9.72,86.3%
+MPC_Basic,3.9,0.56,89.9%
+Naive,0.0,0.0,50.0%

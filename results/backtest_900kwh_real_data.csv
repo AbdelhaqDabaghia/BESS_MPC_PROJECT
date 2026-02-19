@@ -1,0 +1,4 @@
+Strategy,Total Revenue (EUR),Avg/Day (EUR),Final SoC
+MPC_Basic,2263.94,323.42,95.0%
+Realistic_DA+MPC_Penalties,473.02,67.57,86.7%
+Day-Ahead-Advanced,438.63,62.66,63.7%

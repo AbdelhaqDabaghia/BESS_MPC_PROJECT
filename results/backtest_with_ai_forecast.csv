@@ -1,0 +1,3 @@
+Strategy,Total Revenue (EUR),Avg/Day (EUR),Final SoC
+MPC_RollingHorizon_AIForecast,118.64,16.95,69.2%
+DA_with_AIForecast,83.03,11.86,68.9%
