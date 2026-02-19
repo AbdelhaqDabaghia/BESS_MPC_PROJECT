@@ -1,0 +1,26 @@
+{
+  "2026": {
+    "final_soc": 0.19999999902826024,
+    "final_date": "2026-01-28"
+  },
+  "2021": {
+    "final_soc": 0.2000000035658405,
+    "final_date": null
+  },
+  "2022": {
+    "final_soc": 0.20000001965402292,
+    "final_date": null
+  },
+  "2023": {
+    "final_soc": 0.20000000071208507,
+    "final_date": null
+  },
+  "2024": {
+    "final_soc": 0.20000013809416808,
+    "final_date": null
+  },
+  "2025": {
+    "final_soc": 0.19999999954841505,
+    "final_date": null
+  }
+}

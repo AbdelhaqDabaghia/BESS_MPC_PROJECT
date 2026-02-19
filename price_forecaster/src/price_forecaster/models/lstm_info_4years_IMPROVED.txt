@@ -1,0 +1,5 @@
+lookback=96
+scaler_type=RobustScaler
+features=4 (original+momentum+volatility+trend)
+mae_test=5.7312
+architecture=LSTM32+BatchNorm+LSTM16+BatchNorm+Dense8

@@ -1,0 +1,21 @@
+# FILE: requirements.txt (CORRIGÉ POUR VOTRE CODE)
+
+# Web Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+pydantic==2.6.0
+python-dotenv==1.0.0
+
+# API & HTTP
+requests==2.31.0
+
+# Data Science
+numpy==1.26.0
+pandas==2.1.4
+
+# Optimization (CHANGÉ: Gurobi → CVXPY)
+cvxpy==1.4.1
+scipy==1.12.0
+
+# Async
+aiofiles==23.2.1

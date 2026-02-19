@@ -1,0 +1,51 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║           DAY-AHEAD MARKET OPTIMIZATION REPORT (Luxembourg)                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+MARKET DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Market:             EPEX SPOT Day-Ahead (Luxembourg)
+Resolution:         15 minutes (96 periods/day)
+Gate Closure:       J-1 12:00 CET
+Market Clearing:    J-1 12:30 CET
+Data Source:        ENTSO-E API (Real Market Data)
+Timestamp:          2026-01-20T19:19:57.005734
+
+PRICE STATISTICS (REAL MARKET)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Min Price:          EUR 98.14 /MWh
+Max Price:          EUR 358.85 /MWh
+Avg Price:          EUR 156.17 /MWh
+Spread:             EUR 260.71 /MWh
+
+OPTIMIZATION RESULT (Day-Ahead Schedule)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Expected Revenue:   EUR 29.48304373962719
+                    (Arbitrage profit over 24h)
+SoC Initial:        50.0%
+SoC Final:          50.0%
+
+BATTERY SCHEDULE (96 periods of 15 min each)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Power Range:        -50.00 to 50.00 kW
+Strategy:           - Charge during low prices (< 110.03 EUR/MWh)
+                    - Discharge during high prices (> 186.07 EUR/MWh)
+
+PROFILES (Synthetic)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PV Generation:      0.00 to 50.00 MW
+Demand:             20.00 to 40.00 MW
+
+NOTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+This is a STATIC optimization (one-time, J-1).
+On execution day J, the schedule MUST be followed (firm commitment).
+No re-optimization is possible on the day-ahead market.
+
+For adaptive strategies → Consider Intraday or Balancing markets.
+
+NEXT STEP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Run: python tests/test_3_simulate_with_real_prices.py
+     To simulate 24h execution following this day-ahead schedule

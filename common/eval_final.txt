@@ -1,0 +1,56 @@
+Loading prices from C:\Users\dabag\OneDrive\Documents\MPC_RL\BESS_MPC_PROJECT\common\prices_physics_features.csv...
+
+[START] Starting BESS Evaluation (Sample: 30 days)
+--------------------------------------------------
+Testing: 1h battery | Limit: 1 cycles/day...
+
+******************************************************************************
+This program contains Ipopt, a library for large-scale nonlinear optimization.
+ Ipopt is released as open source code under the Eclipse Public License (EPL).
+         For more information visit https://github.com/coin-or/Ipopt
+******************************************************************************
+
+Testing: 1h battery | Limit: 2 cycles/day...
+Testing: 1h battery | Limit: 3 cycles/day...
+Testing: 1h battery | Limit: 4 cycles/day...
+Testing: 2h battery | Limit: 1 cycles/day...
+Testing: 2h battery | Limit: 2 cycles/day...
+Testing: 2h battery | Limit: 3 cycles/day...
+Testing: 2h battery | Limit: 4 cycles/day...
+Testing: 4h battery | Limit: 1 cycles/day...
+Testing: 4h battery | Limit: 2 cycles/day...
+Testing: 4h battery | Limit: 3 cycles/day...
+Testing: 4h battery | Limit: 4 cycles/day...
+
+======================================================================
+ BESS PERFORMANCE EVALUATION REPORT 
+======================================================================
+Duration   | Cycles   | Avg (?/MW)   | Median (?/MW)   | Marginal  
+----------------------------------------------------------------------
+       1h |        1 |        50.40 |           47.95 |      50.40
+       1h |        2 |        50.40 |           47.95 |      -0.00
+       1h |        3 |        50.40 |           47.95 |      -0.00
+       1h |        4 |        50.40 |           47.95 |       0.00
+       2h |        1 |        53.88 |           47.95 |      53.88
+       2h |        2 |        53.88 |           47.95 |      -0.00
+       2h |        3 |        53.88 |           47.95 |       0.00
+       2h |        4 |        53.88 |           47.95 |       0.00
+       4h |        1 |        53.88 |           47.95 |      53.88
+       4h |        2 |        53.88 |           47.95 |       0.00
+       4h |        3 |        53.88 |           47.95 |       0.00
+       4h |        4 |        53.88 |           47.95 |      -0.00
+
+======================================================================
+ANALYSIS & EXPLANATIONS
+======================================================================
+1. Why shorter batteries (1h) often yield higher ?/MW/day?
+   Answer: A 1h battery can be fully cycled more easily in small volatility windows.
+   If a price spike lasts only 1 hour, a 1h battery captures 1MWh per MW of capacity.
+   A 4h battery only captures 0.25MWh per MW of capacity during that same 1h window.
+   Consequently, the 1h battery extracts more value FROM ITS RATING than a longer one.
+
+2. Why profit gains saturate as cycles increase?
+   Answer: Arbitrage relies on price spreads. The first cycle captures the largest
+   spread of the day. Subsequent cycles must target smaller and smaller spreads.
+   Eventually, the spread becomes smaller than the round-trip efficiency losses,
+   making additional cycles unprofitable regardless of the limit.

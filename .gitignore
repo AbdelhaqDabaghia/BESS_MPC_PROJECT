@@ -1,0 +1,22 @@
+# Environnements
+env/
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data lourde
+*.csv
+*.h5
+*.pt
+*.pth
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
